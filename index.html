@@ -33,6 +33,7 @@
     <main>
         <section id="about">
             <h2>About</h2>
+            <div class="row">
             <div class="section__description">
                 <div class="section__description--wrapper">
                     <p class="section__description--para">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsum fugiat eos minima recusandae consectetur labore facere distinctio, sed aliquam iure provident aut reprehenderit cum sapiente, inventore deserunt. Quisquam, consectetur libero.</p>
@@ -43,17 +44,20 @@
                     <img src="./assets/about.jpg">
                 </figure>
             </div>
+            </div>
         </section>
 
         <section id="discord">
         <h2>Discord</h2>
-        <div class="section__description">
+        <div class="row">
+            <div class="section__description">
             <figure class="about__img--wrapper">
             <img src="./assets/discord.png">
             </figure>
             <div>
             <p class="section__description--para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae excepturi nostrum tempora nemo amet, accusamus inventore voluptates rerum voluptatem soluta placeat cumque cupiditate, natus praesentium possimus laborum. Dicta, quam nemo.</p>
             <p class="section__description--para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae excepturi nostrum tempora nemo amet, accusamus inventore voluptates rerum voluptatem soluta placeat cumque cupiditate, natus praesentium possimus laborum. Dicta, quam nemo.</p>
+            </div>
             </div>
         </div>
         </section>
@@ -62,20 +66,21 @@
         <h2>Contact</h2>
         <form>
             <span>Email</span>
-            <input type="text" placeholder="jane@example.com">
+            <input type="email" placeholder="jane@example.com">
             <span>Message</span>
-            <textarea type="text" placeholder="Hello!"></textarea>
-            <button>Contact</button>
+            <textarea type="text" placeholder="Cool website, let's get connected."></textarea>
+            <button>Contact us!</button>
         </form>
         </section>
     </main>
     
-    <footer>
-        <div>
-            <a href="about">About</a>
-            <a href="discord">Discord</a>
-            <a href="contact">Contact</a>
-            <a href="#">Courses</a>
+    <footer id="footer">
+        <img class="footer__logo" src="./assets/FES.svg">
+        <div class="footer__links">
+            <a class="footer__link" href="about">About</a>
+            <a class="footer__link" href="discord">Discord</a>
+            <a class="footer__link" href="contact">Contact</a>
+            <a class="footer__link" href="#">Courses</a>
         </div>
         <p>Copyright Frontend Simplified</p>
     </footer>
